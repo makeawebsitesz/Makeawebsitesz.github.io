@@ -1,7 +1,14 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gZvmvhJ3FOvKr76EHRYq6OpHU4jKVO3S9Em6zB+Tx20=' 'sha256-XMj64XblKZp+Kba5jAzbzz7AAysjXwMgdvQ9Cmn5ooo='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="index,follow">
+<style>[hidden]{display:none!important}img{max-width:100%}.copy a{color:var(--fg);text-underline-offset:3px}.copy a:hover{color:var(--blue)}.consent{font-size:.8rem;color:var(--muted);margin:12px 0 0;line-height:1.5}.consent a{color:var(--blue)}</style>
+<script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.location.href)}catch(e){}}</script>
 <title>Делаю сайты</title>
-<meta name="claude:search" content="Тёмный сайт-портфолио веб-разработчика на русском языке. Вращающаяся 3D-панель с кодом, карточки услуг с ценами для ресторана, салона, барбершопа, кофейни, магазина, автосервиса и фитнес-клуба, галерея работ и форма заявки. Похож на лендинг фрилансера или студии.">
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -244,6 +251,8 @@ textarea{min-height:84px;resize:vertical}
 }
 </style>
 
+</head>
+<body>
 <header class="top" id="top">
   <div class="wrap">
     <a class="logo" href="#hero" aria-label="В начало"><i>&lt;</i><b>dev</b><u>/&gt;</u></a>
@@ -348,7 +357,7 @@ textarea{min-height:84px;resize:vertical}
         <button type="button" id="mailBtn">Почта <small id="mailTxt"></small></button>
       </div>
     </div>
-    <div class="copy">© 2026 · HTML · CSS · JavaScript</div>
+    <div class="copy">© 2026 · <a href="privacy.html">Политика конфиденциальности</a> · <a href="terms.html">Условия услуг</a></div>
   </div>
 </footer>
 
@@ -371,6 +380,7 @@ textarea{min-height:84px;resize:vertical}
           <label for="fMsg">Пожелания</label>
           <textarea id="fMsg" maxlength="500" placeholder="Коротко о бизнесе и задаче (по желанию)"></textarea>
           <button class="btn btn-main" type="submit">Подготовить заявку</button>
+          <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html" target="_blank" rel="noopener noreferrer">политикой конфиденциальности</a> и <a href="terms.html" target="_blank" rel="noopener noreferrer">условиями услуг</a>.</p>
         </form>
       </div>
       <div class="result" id="resView" hidden>
@@ -579,4 +589,5 @@ resCopy.addEventListener('click',function(){
 })();
 </script>
 
-</body></html>
+</body>
+</html>
